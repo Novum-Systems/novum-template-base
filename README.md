@@ -9,7 +9,9 @@ Short, clear description of what this project is and what problem it solves.
 Provide a high-level explanation of the system:
 
 - What it does
+
 - Who it is for
+
 - Why it exists
 
 ---
@@ -17,7 +19,9 @@ Provide a high-level explanation of the system:
 ## 🧩 Features
 
 - Core feature 1
+
 - Core feature 2
+
 - Core feature 3
 
 ---
@@ -27,8 +31,11 @@ Provide a high-level explanation of the system:
 Describe the structure of the system:
 
 - Frontend:
+
 - Backend:
+
 - Infrastructure:
+
 - Other components:
 
 ---
@@ -38,8 +45,11 @@ Describe the structure of the system:
 List the technologies used:
 
 - Language(s):
+
 - Framework(s):
+
 - Database:
+
 - Tools:
 
 ---
@@ -48,8 +58,10 @@ List the technologies used:
 
 ```
 
-/src → core application code\
-/docs → documentation\
+/src → core application code
+
+/docs → documentation
+
 /tests → test files (if applicable)
 
 ```
@@ -67,6 +79,7 @@ Explain any important structure decisions.
 ### Installation
 
 ```bash
+
 # install dependencies
 
 ```
@@ -74,6 +87,7 @@ Explain any important structure decisions.
 ### Running the Project
 
 ```
+
 # run project
 
 ```
@@ -81,6 +95,7 @@ Explain any important structure decisions.
 * * * * *
 
 🧪 Testing
+
 ----------
 
 Explain how testing is handled (if applicable).
@@ -88,6 +103,7 @@ Explain how testing is handled (if applicable).
 * * * * *
 
 📚 Documentation
+
 ----------------
 
 Additional documentation can be found in the `/docs` directory.
@@ -95,17 +111,19 @@ Additional documentation can be found in the `/docs` directory.
 * * * * *
 
 🗺️ Roadmap
+
 -----------
 
--   Feature 1
+-   Feature 1
 
--   Feature 2
+-   Feature 2
 
--   Future improvements
+-   Future improvements
 
 * * * * *
 
 🤝 Contributing
+
 ---------------
 
 See `CONTRIBUTING.md` for workflow and guidelines.
@@ -113,6 +131,7 @@ See `CONTRIBUTING.md` for workflow and guidelines.
 * * * * *
 
 🔐 Security
+
 -----------
 
 See `SECURITY.md` for reporting vulnerabilities.
@@ -120,6 +139,7 @@ See `SECURITY.md` for reporting vulnerabilities.
 * * * * *
 
 📄 License
+
 ----------
 
 This project is licensed under the Novum Systems Source-Available License unless stated otherwise.
@@ -133,9 +153,13 @@ This project is licensed under the Novum Systems Source-Available License unless
 This README:
 
 ✔ works for SaaS, tools, and game systems
+
 ✔ scales with project complexity
+
 ✔ matches real-world engineering repos
+
 ✔ separates concerns cleanly
+
 ✔ integrates with your governance files
 
 ---
@@ -144,12 +168,17 @@ This README:
 
 When creating a new repo:
 
-1. Click **"Use this template"**
-2. Select your template repo
-3. New repo is created with:
-   - README
-   - structure
-   - ready-to-go base
+1\. Click **"Use this template"**
+
+2\. Select your template repo
+
+3\. New repo is created with:
+
+   - README
+
+   - structure
+
+   - ready-to-go base
 
 ---
 
@@ -159,7 +188,8 @@ Add folders to your template repo:
 
 ```
 
-/docs\
+/docs
+
 /src
 
 ```
@@ -168,12 +198,14 @@ And maybe:
 
 ```
 
-/docs/architecture.md\
+/docs/architecture.md
+
 /docs/roadmap.md
 
 ```
 
 This reinforces:
+
 > structured project thinking from the start
 
 ---
@@ -193,8 +225,11 @@ You are creating:
 To avoid overengineering:
 
 - ❌ badges (add later if needed)
+
 - ❌ CI/CD instructions
+
 - ❌ deployment steps (project-specific)
+
 - ❌ API docs (varies per project)
 
 ---
@@ -202,9 +237,15 @@ To avoid overengineering:
 # 🧭 Where everything now lives
 
 | Component | Location |
+
 |----------|--------|
+
 | Org README | `.github/profile/README.md` |
+
 | Issue templates | `.github/ISSUE_TEMPLATE/` |
+
 | PR template | `.github/` |
+
 | Governance files | `.github/` |
+
 | Project README template | ✅ Template repo |
